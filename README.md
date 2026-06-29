@@ -15,7 +15,7 @@ Proyecto academico para comparar dos landing pages generadas por agentes de desa
 
 Link de Vercel:
 
-(https://pf-2-leoanardo-vargas.vercel.app/)
+https://pf-2-leoanardo-vargas.vercel.app/
 
 La portada principal es `index.html` y contiene tres accesos:
 
